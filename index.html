@@ -230,6 +230,11 @@ section{padding:120px 0}
 .proj-visual.v3{background:radial-gradient(circle at 70% 20%,rgba(217,180,95,.35),transparent 55%),linear-gradient(135deg,#070b10,#1d1708 60%,#3a2a0a)}
 .proj-visual.v3 .proj-name strong{color:#f3d58a;letter-spacing:.06em}
 .proj-tag.gate{background:rgba(217,180,95,.18);color:#9a7420}
+.proj-visual.v4{background:linear-gradient(180deg,#8fd0f5 0%,#e8f6ff 48%,#6ec3dc 52%,#3f97c2 100%)}
+.proj-visual.v4 .proj-name strong{color:#1e4f2a;letter-spacing:.04em}
+.proj-tag.kt{background:rgba(63,155,107,.14);color:#2f7d55}
+.proj-link.sub{background:transparent;color:var(--ink-sub);border:1.5px solid currentColor;margin-left:8px}
+.proj-link.kt{background:linear-gradient(90deg,#3f9b6b,#8fd47a);color:#fff}
 .proj-link{display:inline-flex;align-items:center;gap:6px;margin-top:20px;padding:11px 22px;border-radius:999px;background:linear-gradient(90deg,#b8923f,#f3d58a);color:#1a1408;font-weight:700;font-size:14px;transition:transform .2s,box-shadow .2s}
 .proj-link:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(184,146,63,.8)}
 .proj-body h3{font-size:21px;font-weight:900;line-height:1.5}
@@ -517,6 +522,21 @@ footer ul a:hover{color:#fff}
             <a class="proj-link" href="https://oga-0923.github.io/project-gate/" target="_blank" rel="noopener" data-i18n="pg_play">今すぐプレイ →</a>
   </div>
 </article>
+<article class="proj reveal">
+  <div class="proj-visual v4">
+    <div class="proj-name">
+      <div class="ico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="16.5" rx="9" ry="3.6" fill="#f6e0b5" stroke="#3a2a20"/><ellipse cx="12" cy="15.8" rx="7.2" ry="2.6" fill="#8fd47a" stroke="none"/><path d="M12 15V9" stroke="#3f9b4f"/><path d="M12 10c-1-2-3-2.5-4.5-2 .8 1.6 2.6 2.3 4.5 2zM12 10c1-2 3-2.5 4.5-2-.8 1.6-2.6 2.3-4.5 2z" fill="#7ed957" stroke="#3f9b4f"/></svg></div>
+      <strong>ことわりの島</strong>
+    </div>
+  </div>
+  <div class="proj-body">
+    <span class="proj-tag kt" data-i18n="kt_tag">自社プロダクト（ベータ版）</span>
+    <h3><span class="en">KOTOWARI ISLAND</span><span data-i18n="kt_h">学びに気づく、島ぐらしゲーム</span></h3>
+    <p data-i18n="kt_p1">島を育てながら、算数・数学のきまり（ことわり）に自分で気づいていく教育ゲームです。比例や割合から高校の指数・三角比まで、教科書の言葉を使わずに遊びの中で体験し、授業で「なんか知ってる！」となることを目指しています。</p>
+    <p data-i18n="kt_p2">塾の授業と連携した効果検証を進めています。スマートフォン・タブレット・パソコンのブラウザで遊べて、課金・広告はなく、記録は端末の中だけに保存されます。</p>
+    <a class="proj-link kt" href="./kotowari/" target="_blank" rel="noopener" data-i18n="kt_play">今すぐプレイ →</a><a class="proj-link sub" href="./kotowari/about.html" target="_blank" rel="noopener" data-i18n="kt_about">おうちの方・先生へ</a>
+  </div>
+</article>
       </div>
     </div>
   </section>
@@ -668,6 +688,12 @@ en: {
   pg_p1: "A 3D card battle game where you build your own deck from monsters and spells across many elements — fire, lightning, water and more. Open packs, collect cards and fine-tune your deck.",
   pg_p2: "Play right in the browser on your smartphone or PC, or in VR/MR on devices such as Meta Quest. We are developing it in multiple languages for players around the world.",
   pg_play: "Play now →",
+  kt_tag: "In-house product (beta)",
+  kt_h: "An island-life game where learning clicks",
+  kt_p1: "An educational game where you grow your own island and discover the rules of math by yourself. From proportions and percentages up to high-school exponentials and trigonometry, students experience each rule through play — without textbook terms — so that in class they think, “Wait, I know this!”",
+  kt_p2: "We are verifying its effect together with cram-school lessons. It runs in the browser on smartphones, tablets and PCs, with no purchases or ads, and all records stay on the device.",
+  kt_play: "Play now →",
+  kt_about: "For parents & teachers",
   appr_h2: "Before building a system, we get to know the site.",
   st1: "We listen to people on site to understand workflows and challenges.",
   st2: "We sort out the features you truly need and work out the best solution together.",
@@ -730,6 +756,12 @@ zh: {
   pg_p1: "组合火、雷、水等多种属性的怪兽与魔法，用专属卡组展开对战的 3D 卡牌对战游戏。尽享开卡包、收集卡牌与组建卡组的乐趣。",
   pg_p2: "只需手机或电脑的浏览器即可游玩，还支持在 Meta Quest 等设备上进行 VR／MR 游玩。我们正以多语言面向全球玩家进行开发。",
   pg_play: "立即游玩 →",
+  kt_tag: "自研产品（测试版）",
+  kt_h: "在岛屿生活中领悟学习",
+  kt_p1: "一款一边培育自己的小岛、一边自己发现数学规律的教育游戏。从比例、百分比到高中的指数与三角比，不使用课本术语，而是在游戏中亲身体验，目标是让学生在课堂上觉得“这个我好像知道！”。",
+  kt_p2: "我们正与补习班的课程合作验证其效果。可在手机、平板和电脑的浏览器中游玩，没有付费和广告，记录只保存在设备中。",
+  kt_play: "立即游玩 →",
+  kt_about: "致家长与老师",
   appr_h2: "在开发系统之前，先了解现场。",
   st1: "倾听现场的声音，理解业务流程与课题。",
   st2: "梳理真正需要的功能，与您一起思考最佳解决方案。",
@@ -791,6 +823,12 @@ hi: {
   pg_p1: "आग, बिजली, पानी जैसे कई तत्वों के राक्षसों और जादू को मिलाकर अपने खुद के डेक से लड़ने वाला 3D कार्ड बैटल गेम। पैक खोलने, कार्ड इकट्ठा करने और डेक बनाने का मज़ा लीजिए।",
   pg_p2: "इसे स्मार्टफ़ोन या PC के ब्राउज़र में सीधे खेला जा सकता है, और Meta Quest जैसे डिवाइस पर VR/MR में भी। हम इसे दुनिया भर के खिलाड़ियों के लिए कई भाषाओं में विकसित कर रहे हैं।",
   pg_play: "अभी खेलें →",
+  kt_tag: "हमारा अपना उत्पाद (बीटा)",
+  kt_h: "द्वीप-जीवन खेल, जिसमें सीखना अपने-आप समझ आता है",
+  kt_p1: "एक शैक्षिक खेल जिसमें आप अपना द्वीप बसाते हुए गणित के नियम स्वयं खोजते हैं। अनुपात और प्रतिशत से लेकर हाई स्कूल के घातांक और त्रिकोणमिति तक — पाठ्यपुस्तक के शब्दों के बिना, खेल में अनुभव करके — ताकि कक्षा में विद्यार्थी सोचें, “अरे, यह तो मुझे पता है!”",
+  kt_p2: "हम कोचिंग कक्षाओं के साथ मिलकर इसके प्रभाव की जाँच कर रहे हैं। यह स्मार्टफ़ोन, टैबलेट और PC के ब्राउज़र में चलता है; कोई ख़रीद या विज्ञापन नहीं, और सारा रिकॉर्ड डिवाइस में ही रहता है।",
+  kt_play: "अभी खेलें →",
+  kt_about: "अभिभावकों और शिक्षकों के लिए",
   appr_h2: "सिस्टम बनाने से पहले, कार्यस्थल को समझना।",
   st1: "हम कार्यस्थल के लोगों की बात सुनकर कार्य-प्रवाह और चुनौतियों को समझते हैं।",
   st2: "वास्तव में ज़रूरी सुविधाओं को तय करके, आपके साथ मिलकर सबसे अच्छा समाधान सोचते हैं।",
@@ -851,6 +889,12 @@ es: {
   pg_p1: "Un juego de batallas de cartas en 3D en el que combinas monstruos y hechizos de muchos elementos —fuego, rayo, agua y más— para luchar con tu propio mazo. Abre sobres, colecciona cartas y arma tu mazo.",
   pg_p2: "Se juega directamente en el navegador del móvil o del PC, y también en VR/MR con dispositivos como Meta Quest. Lo desarrollamos en varios idiomas para jugadores de todo el mundo.",
   pg_play: "Jugar ahora →",
+  kt_tag: "Producto propio (beta)",
+  kt_h: "Un juego de vida en una isla donde aprender encaja solo",
+  kt_p1: "Un juego educativo en el que haces crecer tu propia isla y descubres por ti mismo las reglas de las matemáticas. Desde la proporcionalidad y los porcentajes hasta las exponenciales y la trigonometría de bachillerato, se viven jugando —sin términos de libro de texto— para que en clase pienses: «¡Esto ya lo conozco!».",
+  kt_p2: "Estamos verificando su efecto junto con clases de academia. Se juega en el navegador del móvil, la tableta o el PC, sin compras ni anuncios, y los registros se guardan solo en el dispositivo.",
+  kt_play: "Jugar ahora →",
+  kt_about: "Para familias y docentes",
   appr_h2: "Antes de crear un sistema, conocemos el terreno.",
   st1: "Escuchamos a las personas en el terreno para entender los flujos de trabajo y los problemas.",
   st2: "Definimos las funciones realmente necesarias y pensamos contigo la mejor solución.",
@@ -911,6 +955,12 @@ ar: {
   pg_p1: "لعبة معارك بطاقات ثلاثية الأبعاد تجمع فيها وحوشًا وتعاويذ من عناصر متنوعة — النار والبرق والماء وغيرها — لتقاتل بمجموعتك الخاصة. افتح الحزم واجمع البطاقات وابنِ مجموعتك.",
   pg_p2: "تُلعب مباشرة في متصفح الهاتف أو الحاسوب، كما تدعم الواقع الافتراضي والمختلط على أجهزة مثل Meta Quest. نطوّرها بعدة لغات للاعبين حول العالم.",
   pg_play: "العب الآن ←",
+  kt_tag: "منتج خاص بنا (نسخة تجريبية)",
+  kt_h: "لعبة حياة على جزيرة يصبح فيها التعلّم اكتشافًا",
+  kt_p1: "لعبة تعليمية تنمّي فيها جزيرتك وتكتشف بنفسك قواعد الرياضيات. من التناسب والنسب المئوية إلى الدوال الأسية وحساب المثلثات في المرحلة الثانوية، يعيشها الطالب أثناء اللعب دون مصطلحات الكتب المدرسية، حتى يقول في الصف: «أظنني أعرف هذا!».",
+  kt_p2: "نعمل على التحقق من أثرها بالتعاون مع دروس مراكز التقوية. تُلعب في متصفح الهاتف أو الجهاز اللوحي أو الحاسوب، بلا مشتريات ولا إعلانات، وتبقى السجلات على الجهاز فقط.",
+  kt_play: "العب الآن ←",
+  kt_about: "لأولياء الأمور والمعلمين",
   appr_h2: "قبل بناء النظام، نتعرّف على الميدان.",
   st1: "نستمع إلى العاملين في الموقع لفهم سير العمل والتحديات.",
   st2: "نحدّد الوظائف الضرورية فعلًا، ونفكّر معك في الحل الأمثل.",
@@ -971,6 +1021,12 @@ fr: {
   pg_p1: "Un jeu de combat de cartes en 3D où vous associez monstres et sorts de nombreux éléments — feu, foudre, eau et plus — pour combattre avec votre propre deck. Ouvrez des boosters, collectionnez les cartes et construisez votre deck.",
   pg_p2: "Il se joue directement dans le navigateur sur smartphone et PC, ainsi qu'en VR/MR sur des appareils comme le Meta Quest. Nous le développons en plusieurs langues pour les joueurs du monde entier.",
   pg_play: "Jouer maintenant →",
+  kt_tag: "Produit maison (bêta)",
+  kt_h: "Un jeu de vie sur une île où l’on apprend sans s’en rendre compte",
+  kt_p1: "Un jeu éducatif où l’on fait grandir son île tout en découvrant soi-même les règles des mathématiques. De la proportionnalité et des pourcentages jusqu’aux exponentielles et à la trigonométrie du lycée, on les vit en jouant — sans vocabulaire de manuel — pour qu’en classe on se dise : « Ça, je connais ! »",
+  kt_p2: "Nous évaluons son effet en lien avec des cours de soutien scolaire. Il se joue dans le navigateur sur smartphone, tablette et PC, sans achats ni publicités, et les données restent sur l’appareil.",
+  kt_play: "Jouer maintenant →",
+  kt_about: "Pour les parents et enseignants",
   appr_h2: "Avant de créer un système, nous apprenons à connaître le terrain.",
   st1: "Nous écoutons le terrain pour comprendre les processus et les problèmes.",
   st2: "Nous identifions les fonctions vraiment utiles et cherchons avec vous la meilleure solution.",
@@ -1031,6 +1087,12 @@ bn: {
   pg_p1: "আগুন, বজ্র, পানি ইত্যাদি নানা উপাদানের দানব ও জাদু মিলিয়ে নিজের ডেক দিয়ে লড়াই করার একটি 3D কার্ড ব্যাটল গেম। প্যাক খোলা, কার্ড সংগ্রহ ও ডেক সাজানোর আনন্দ নিন।",
   pg_p2: "স্মার্টফোন বা কম্পিউটারের ব্রাউজারেই খেলা যায়, আর Meta Quest-এর মতো ডিভাইসে VR/MR-এও খেলা যায়। বিশ্বজুড়ে খেলোয়াড়দের জন্য আমরা এটি বহু ভাষায় তৈরি করছি।",
   pg_play: "এখনই খেলুন →",
+  kt_tag: "আমাদের নিজস্ব পণ্য (বিটা)",
+  kt_h: "দ্বীপ-জীবনের খেলা, যেখানে শেখাটা নিজে থেকেই ধরা দেয়",
+  kt_p1: "একটি শিক্ষামূলক খেলা যেখানে নিজের দ্বীপ গড়ে তুলতে তুলতে গণিতের নিয়ম নিজেই আবিষ্কার করা যায়। অনুপাত ও শতকরা থেকে উচ্চমাধ্যমিকের সূচক ও ত্রিকোণমিতি পর্যন্ত — পাঠ্যবইয়ের শব্দ ছাড়াই খেলার মধ্যে অনুভব করে — যাতে ক্লাসে মনে হয়, “এটা তো আমি জানি!”",
+  kt_p2: "আমরা কোচিং ক্লাসের সঙ্গে মিলে এর প্রভাব যাচাই করছি। স্মার্টফোন, ট্যাবলেট ও কম্পিউটারের ব্রাউজারে খেলা যায়; কোনো কেনাকাটা বা বিজ্ঞাপন নেই, আর সব তথ্য ডিভাইসেই থাকে।",
+  kt_play: "এখনই খেলুন →",
+  kt_about: "অভিভাবক ও শিক্ষকদের জন্য",
   appr_h2: "সিস্টেম তৈরির আগে, কর্মক্ষেত্রকে জানি।",
   st1: "কর্মক্ষেত্রের মানুষের কথা শুনে কাজের ধারা ও সমস্যা বুঝি।",
   st2: "সত্যিই প্রয়োজনীয় ফিচার নির্ধারণ করে, আপনার সাথে মিলে সেরা সমাধান ভাবি।",
@@ -1091,6 +1153,12 @@ pt: {
   pg_p1: "Um jogo de batalha de cartas em 3D em que você combina monstros e magias de vários elementos — fogo, raio, água e mais — para lutar com seu próprio deck. Abra pacotes, colecione cartas e monte seu deck.",
   pg_p2: "Roda direto no navegador do celular ou do PC, e também em VR/MR em dispositivos como o Meta Quest. Estamos desenvolvendo em vários idiomas para jogadores do mundo todo.",
   pg_play: "Jogar agora →",
+  kt_tag: "Produto próprio (beta)",
+  kt_h: "Um jogo de vida numa ilha em que aprender acontece naturalmente",
+  kt_p1: "Um jogo educativo em que você faz sua ilha crescer e descobre sozinho as regras da matemática. De proporção e porcentagem até exponenciais e trigonometria do ensino médio, tudo é vivido brincando — sem termos de livro didático — para que, na aula, o aluno pense: “Isso eu já conheço!”",
+  kt_p2: "Estamos verificando seu efeito em parceria com aulas de reforço. Funciona no navegador do celular, tablet e PC, sem compras nem anúncios, e os registros ficam apenas no aparelho.",
+  kt_play: "Jogar agora →",
+  kt_about: "Para famílias e professores",
   appr_h2: "Antes de criar o sistema, conhecemos o campo.",
   st1: "Ouvimos quem está em campo para entender o fluxo de trabalho e os desafios.",
   st2: "Definimos as funções realmente necessárias e pensamos juntos na melhor solução.",
@@ -1151,6 +1219,12 @@ ru: {
   pg_p1: "3D-игра с карточными битвами: соберите собственную колоду из монстров и заклинаний разных стихий — огня, молнии, воды и других — и сражайтесь. Открывайте наборы, коллекционируйте карты и составляйте колоду.",
   pg_p2: "Играть можно прямо в браузере смартфона или ПК, а также в VR/MR на устройствах вроде Meta Quest. Мы разрабатываем игру на нескольких языках для игроков по всему миру.",
   pg_play: "Играть сейчас →",
+  kt_tag: "Собственный продукт (бета)",
+  kt_h: "Игра о жизни на острове, где знания приходят сами",
+  kt_p1: "Обучающая игра, в которой вы развиваете свой остров и сами открываете законы математики. От пропорций и процентов до показательных функций и тригонометрии старшей школы — всё проживается в игре, без учебных терминов, чтобы на уроке ученик подумал: «Я это уже знаю!»",
+  kt_p2: "Мы проверяем её эффективность вместе с занятиями в учебном центре. Игра работает в браузере смартфона, планшета и ПК, без покупок и рекламы, а все данные хранятся только на устройстве.",
+  kt_play: "Играть сейчас →",
+  kt_about: "Родителям и учителям",
   appr_h2: "Прежде чем создавать систему, мы изучаем реальную работу.",
   st1: "Слушаем людей на местах, чтобы понять процессы и проблемы.",
   st2: "Определяем действительно нужные функции и вместе находим лучшее решение.",
@@ -1211,6 +1285,12 @@ id: {
   pg_p1: "Game pertarungan kartu 3D tempat Anda memadukan monster dan sihir dari berbagai elemen — api, petir, air, dan lainnya — untuk bertarung dengan dek Anda sendiri. Buka paket, kumpulkan kartu, dan susun dek Anda.",
   pg_p2: "Bisa dimainkan langsung di browser ponsel atau PC, juga dalam VR/MR di perangkat seperti Meta Quest. Kami mengembangkannya dalam berbagai bahasa untuk pemain di seluruh dunia.",
   pg_play: "Main sekarang →",
+  kt_tag: "Produk sendiri (beta)",
+  kt_h: "Game kehidupan di pulau tempat belajar terasa alami",
+  kt_p1: "Game edukasi tempat Anda menumbuhkan pulau sendiri sambil menemukan aturan matematika secara mandiri. Dari perbandingan dan persentase hingga eksponen dan trigonometri tingkat SMA, semuanya dialami lewat permainan — tanpa istilah buku pelajaran — agar di kelas siswa berpikir, “Ini aku sudah tahu!”",
+  kt_p2: "Kami sedang menguji dampaknya bersama kelas bimbingan belajar. Bisa dimainkan di browser ponsel, tablet, dan PC, tanpa pembelian maupun iklan, dan semua catatan tersimpan di perangkat saja.",
+  kt_play: "Main sekarang →",
+  kt_about: "Untuk orang tua & guru",
   appr_h2: "Sebelum membuat sistem, kami memahami lapangan.",
   st1: "Kami mendengarkan orang-orang di lapangan untuk memahami alur kerja dan tantangannya.",
   st2: "Kami merumuskan fitur yang benar-benar dibutuhkan dan bersama Anda mencari solusi terbaik.",

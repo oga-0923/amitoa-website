@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>おうちの方・先生へ | ことわりの島</title>
+<meta name="description" content="ことわりの島（ベータ版）の説明：どんなゲームか、安心のための約束、データの保存、問い合わせ先。" />
+<link rel="icon" type="image/png" href="./icons/icon-192.png" />
+<style>
+  :root {
+    --bg: #fbf6ec; --card: #fffdf8; --ink: #3a2a20; --muted: #6f6257; --line: #e6dccb;
+    --accent: #e8743b; --good: #3f9b6b; --beta-bg: #fff1d6; --beta-ink: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #221c17; --card: #2c251f; --ink: #f3eadf; --muted: #c2b5a6; --line: #4a3f35;
+      --accent: #ff9a5c; --good: #6fd0a0; --beta-bg: #4a3a1c; --beta-ink: #ffd88a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #221c17; --card: #2c251f; --ink: #f3eadf; --muted: #c2b5a6; --line: #4a3f35;
+    --accent: #ff9a5c; --good: #6fd0a0; --beta-bg: #4a3a1c; --beta-ink: #ffd88a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Noto Sans JP", sans-serif;
+    font-size: 17px; line-height: 1.85;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 26px; line-height: 1.4; margin: 0; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  h3 { font-size: 17px; margin: 18px 0 4px; }
+  p { margin: 8px 0; }
+  ul { padding-left: 1.3em; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .beta { background: var(--beta-bg); color: var(--beta-ink); border-radius: 14px; padding: 12px 16px; margin: 18px 0; }
+  .beta strong { display: block; margin-bottom: 2px; }
+  .play {
+    display: inline-block; margin: 14px 0 4px; padding: 12px 26px; border-radius: 999px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: bold; font-size: 18px;
+  }
+  .promise { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin: 12px 0; }
+  .promise div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .promise b { display: block; color: var(--good); }
+  .muted { color: var(--muted); font-size: 15px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="./icons/icon-192.png" alt="" />
+    <div>
+      <h1>ことわりの島<br /><span style="font-size:18px">おうちの方・先生へ</span></h1>
+    </div>
+  </header>
+
+  <div class="beta">
+    <strong>いまは ベータ版（試験公開）です</strong>
+    学習内容（数値・学年・説明）は、塾講師による確認を進めているところです。まちがいや気になる点があれば、下の「問い合わせ」から教えてください。
+  </div>
+
+  <a class="play" href="./">ゲームを ひらく</a>
+
+  <h2>どんなゲーム？</h2>
+  <p>島を育てながら、仲間の生き物と一緒に橋を架けたり、市場でこうかんしたり、種を育てたりして遊びます。遊びの中には、算数・数学の「きまり（ことわり）」がしかけてあります。</p>
+  <ul>
+    <li>ゲームの中では「比例」「割合」などの教科書の言葉は出しません。きまりは、遊びの手ざわりとして体に入れます。</li>
+    <li>力まかせでもかならず先へ進めます。きまりに自分で気づくと、ぐっと楽になり、「ひらめいた！」の演出が出ます。</li>
+    <li>学校の名前は、図鑑の「うらページ」にだけ書いてあります。授業でその言葉を聞いたときに「なんか知ってる！」となるのがねらいです。</li>
+  </ul>
+  <h3>出てくる内容</h3>
+  <p>小学校の割合・比・比例から、中学校の一次関数・y=ax²・相似、遊び進めると高校の指数・対数・三角比まで出てきます。英語の数の言い方（1〜20）もあります。対象のめやすは小学5年生〜高校生です。</p>
+
+  <h2>安心して遊んでもらうための約束</h2>
+  <div class="promise">
+    <div><b>課金・広告なし</b>お金で買うもの、くじ、広告はありません。</div>
+    <div><b>アカウント不要</b>名前・学校名・住所・メールアドレスを入力する場所はありません。</div>
+    <div><b>データは端末の中だけ</b>遊んだ記録やセーブは、この端末のブラウザの中だけに保存し、運営者には送られません。</div>
+    <div><b>休けいを すすめる</b>30分つづけて遊ぶと、キャラクターが休けいをすすめます。夜9時以降は「おやすみ」をすすめます。</div>
+    <div><b>やらなくても 損しない</b>毎日やらないと失うしくみ、期間限定で消えるものはありません。</div>
+    <div><b>時間の上限</b>おうちの方が1日に遊べる時間を決められます（下を見てください）。</div>
+  </div>
+
+  <h2>おうちの方の設定（灯台）</h2>
+  <p>島の画面の右下にある「せってい」（灯台）から入ります。はじめに4けたの「あいことば」を決めると、その先で次のことができます。</p>
+  <ul>
+    <li>1日に遊べる時間（きめない・30分・45分・60分）</li>
+    <li>夜9時の「おやすみ」のすすめ（する・しない）</li>
+    <li>セーブを ファイルにのこす・読みこむ（下の「データの保存について」）</li>
+  </ul>
+
+  <h2>データの保存について（だいじ）</h2>
+  <p>セーブはこの端末のブラウザの中にしかありません。次のようなときに消えてしまうことがあります。</p>
+  <ul>
+    <li>ブラウザの「履歴とサイトデータを消す」をしたとき</li>
+    <li>iPhone・iPad の Safari で、このページを長いあいだ（7日ほど）開かなかったとき</li>
+    <li>シークレット（プライベート）モードで遊んだとき</li>
+  </ul>
+  <h3>消えないようにするには</h3>
+  <ul>
+    <li><b>ホーム画面に追加する（おすすめ）</b>：iPhone・iPad は Safari の共有ボタン →「ホーム画面に追加」。Android・Chromebook は Chrome のメニュー →「アプリをインストール」（または「ホーム画面に追加」）。アプリのように全画面で開け、電波がなくても遊べます。</li>
+    <li><b>セーブをファイルにのこす</b>：灯台の「セーブを ファイルに のこす」で、セーブのファイルを作れます。新しい端末や、データが消えたときは「セーブを 読みこむ」でもどせます。</li>
+  </ul>
+
+  <h2>先生へ（授業でのふりかえり）</h2>
+  <p>島の画面の「ふりかえり」から、授業のあとに「授業で知ってると感じたか」「楽しかったか」を答えられます。答えは端末の中に記録され、生徒が自分で「きろくのファイル」を作って先生に渡すしくみです（自動では送られません）。集めたファイルは <a href="./teacher.html">教員画面</a> で集計できます。教員画面のデータも、その先生のブラウザの中だけに保存されます。</p>
+  <p class="muted">生徒には氏名を入力させず、出席番号やニックネームを使ってください。学年の入力は任意です。</p>
+
+  <h2>外部のサービスについて</h2>
+  <ul>
+    <li>このゲームは、株式会社AMITOA のホームページと同じく GitHub Pages（GitHub, Inc.）で公開しています。ページを開くと、GitHub のサーバーに通常のアクセス記録（IPアドレスなど）が残ることがあります。</li>
+    <li>文字の形（フォント）を Google Fonts から読みこんでいます。そのとき Google のサーバーにも通常のアクセス情報が送られます。</li>
+    <li>英語の読み上げは、端末に入っている読み上げ機能を使います。</li>
+    <li>アクセス解析・広告のためのツールは使っていません。</li>
+  </ul>
+
+  <h2>運営・問い合わせ</h2>
+  <p>運営：<a href="../">株式会社AMITOA</a></p>
+  <p>まちがいの報告やご意見は、<a href="../#contact">AMITOA のお問い合わせ</a>からお寄せください。GitHub をお使いの方は <a href="https://github.com/oga-0923/kotowari-no-shima/issues">GitHub の Issues</a> でも受けつけています（書きこんだ内容は公開されるので、個人情報は書かないでください）。</p>
+
+  <footer>
+    <p>キャラクター・絵・音楽は、このゲームのために作ったオリジナルです。使っているソフトウェアのライセンス表示は <a href="./licenses.txt">こちら</a>。</p>
+    <p>© 株式会社AMITOA</p>
+  </footer>
+</main>
+</body>
+</html>
